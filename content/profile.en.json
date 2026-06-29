@@ -1,0 +1,25 @@
+{
+  "name": "Sihyun Chung",
+  "nickname": "Sienna",
+  "tagline": "Developer crafting thoughtful digital experiences.",
+  "bio": [
+    "I'm Sihyun Chung, also known as Sienna — a developer who enjoys turning ideas into clean, usable products.",
+    "I focus on building web applications with attention to detail, performance, and accessibility. I care about how things work under the hood as much as how they look and feel.",
+    "When I'm not coding, I like exploring new tools, refining side projects, and learning from the communities around the technologies I use."
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Git"
+  ],
+  "links": {
+    "email": "hello@sihyunchung.dev",
+    "github": "https://github.com/sihyunchung",
+    "linkedin": "https://linkedin.com/in/sihyunchung"
+  }
+}

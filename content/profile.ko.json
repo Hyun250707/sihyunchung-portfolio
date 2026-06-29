@@ -1,0 +1,25 @@
+{
+  "name": "정시현",
+  "nickname": "Sienna",
+  "tagline": "사용자 경험을 고민하며 만드는 개발자입니다.",
+  "bio": [
+    "Sienna라고도 불리는 정시현입니다. 아이디어를 깔끔하고 사용하기 좋은 제품으로 구현하는 일을 좋아합니다.",
+    "웹 애플리케이션을 만들 때 성능, 접근성, 디테일을 중요하게 생각합니다. 겉모습만큼 내부 구조와 동작 방식도 신경 씁니다.",
+    "코딩 외에도 새로운 도구를 탐색하고, 사이드 프로젝트를 다듬으며, 관심 있는 기술 커뮤니티에서 배우는 시간을 즐깁니다."
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Git"
+  ],
+  "links": {
+    "email": "hello@sihyunchung.dev",
+    "github": "https://github.com/sihyunchung",
+    "linkedin": "https://linkedin.com/in/sihyunchung"
+  }
+}

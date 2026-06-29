@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "viewProjects": "View projects"
+  },
+  "about": {
+    "title": "About",
+    "skillsTitle": "Skills"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewDemo": "Live demo",
+    "viewRepo": "Source code"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to reach out for collaborations or just a friendly hello.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "builtWith": "Built with Next.js"
+  }
+}

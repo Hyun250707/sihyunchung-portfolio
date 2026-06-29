@@ -1,0 +1,81 @@
+{
+  "projects": [
+    {
+      "slug": "portfolio-site",
+      "featured": true,
+      "period": "2025",
+      "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "next-intl"],
+      "links": {
+        "repo": "https://github.com/sihyunchung/sihyunchung-portfolio"
+      },
+      "en": {
+        "title": "Personal Portfolio",
+        "summary": "A bilingual portfolio site with a minimal, typography-focused design.",
+        "description": "Built with Next.js App Router and next-intl for Korean/English support. Content is managed through JSON files for easy updates without code changes."
+      },
+      "ko": {
+        "title": "개인 포트폴리오",
+        "summary": "미니멀하고 타이포 중심의 한/영 포트폴리오 사이트입니다.",
+        "description": "Next.js App Router와 next-intl로 한/영을 지원합니다. JSON 파일로 콘텐츠를 관리해 코드 수정 없이 업데이트할 수 있습니다."
+      }
+    },
+    {
+      "slug": "task-flow",
+      "featured": true,
+      "period": "2024",
+      "techStack": ["React", "Node.js", "PostgreSQL", "REST API"],
+      "links": {
+        "demo": "https://example.com/task-flow",
+        "repo": "https://github.com/sihyunchung/task-flow"
+      },
+      "en": {
+        "title": "Task Flow",
+        "summary": "A team task manager with real-time status updates and filtering.",
+        "description": "Full-stack web app for tracking team tasks with role-based access, drag-and-drop boards, and activity history."
+      },
+      "ko": {
+        "title": "Task Flow",
+        "summary": "실시간 상태 업데이트와 필터링이 가능한 팀 태스크 매니저입니다.",
+        "description": "역할 기반 접근, 드래그 앤 드롭 보드, 활동 기록을 제공하는 풀스택 웹 앱입니다."
+      }
+    },
+    {
+      "slug": "weather-dash",
+      "featured": true,
+      "period": "2024",
+      "techStack": ["TypeScript", "React", "OpenWeather API"],
+      "links": {
+        "demo": "https://example.com/weather-dash"
+      },
+      "en": {
+        "title": "Weather Dash",
+        "summary": "A clean weather dashboard with location search and 5-day forecasts.",
+        "description": "Responsive weather app integrating a public API with geolocation, unit toggles, and saved favorite cities."
+      },
+      "ko": {
+        "title": "Weather Dash",
+        "summary": "위치 검색과 5일 예보를 제공하는 깔끔한 날씨 대시보드입니다.",
+        "description": "공개 API, geolocation, 단위 전환, 즐겨찾기 도시 저장 기능을 갖춘 반응형 날씨 앱입니다."
+      }
+    },
+    {
+      "slug": "study-notes",
+      "featured": false,
+      "period": "2023",
+      "techStack": ["Python", "Flask", "SQLite"],
+      "links": {
+        "repo": "https://github.com/sihyunchung/study-notes"
+      },
+      "en": {
+        "title": "Study Notes",
+        "summary": "A lightweight note-taking app for organizing study materials by topic.",
+        "description": "Simple CRUD application with markdown support, tagging, and full-text search across notes."
+      },
+      "ko": {
+        "title": "Study Notes",
+        "summary": "주제별로 학습 자료를 정리하는 가벼운 노트 앱입니다.",
+        "description": "마크다운, 태그, 전체 텍스트 검색을 지원하는 간단한 CRUD 애플리케이션입니다."
+      }
+    }
+  ]
+}

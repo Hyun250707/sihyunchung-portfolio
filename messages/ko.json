@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "about": "소개",
+    "projects": "프로젝트",
+    "contact": "연락처"
+  },
+  "hero": {
+    "viewProjects": "프로젝트 보기"
+  },
+  "about": {
+    "title": "소개",
+    "skillsTitle": "기술 스택"
+  },
+  "projects": {
+    "title": "프로젝트",
+    "viewDemo": "라이브 데모",
+    "viewRepo": "소스 코드"
+  },
+  "contact": {
+    "title": "연락처",
+    "subtitle": "협업이나 가벼운 인사 모두 환영합니다.",
+    "email": "이메일",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "builtWith": "Next.js로 제작"
+  }
+}
