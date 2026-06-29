@@ -1,0 +1,123 @@
+{
+  "experiences": [
+    {
+      "slug": "melbourne-consulate-intern",
+      "ongoing": true,
+      "en": {
+        "title": "Intern — Consulate-General of the Republic of Korea in Melbourne",
+        "period": "Jul 2026 – Present",
+        "description": "Supporting consular and administrative work at the Consulate-General of the Republic of Korea in Melbourne, Australia."
+      },
+      "ko": {
+        "title": "주호주연방 대한민국 대사관 멜번 분관 인턴",
+        "period": "2026.7 ~",
+        "description": "호주 멜번 소재 주호주연방 대한민국 대사관 멜번 분관에서 영사·행정 업무를 지원하며 인턴십을 진행 중입니다."
+      }
+    },
+    {
+      "slug": "club-president",
+      "en": {
+        "title": "President — IT's Club",
+        "period": "2025",
+        "description": "Led IT's, a university IT club, planning activities and coordinating members."
+      },
+      "ko": {
+        "title": "IT's 동아리 회장",
+        "period": "2025",
+        "description": "대학 IT 동아리 IT's를 이끌며 활동 기획 및 구성원 운영을 담당했습니다."
+      }
+    },
+    {
+      "slug": "undergraduate-researcher",
+      "ongoing": true,
+      "en": {
+        "title": "Undergraduate Research Student",
+        "period": "Jan 2026 – Present",
+        "description": "Affiliated with a faculty research lab as an undergraduate research student."
+      },
+      "ko": {
+        "title": "학부연구생",
+        "period": "2026.1 ~",
+        "description": "교수 연구실에 학부연구생으로 소속되어 연구실 활동에 참여했습니다."
+      }
+    },
+    {
+      "slug": "mentor-alliance",
+      "en": {
+        "title": "Korea University Student Mentor Alliance",
+        "period": "2025",
+        "description": "Mentored middle and high school students through on-site visit programs."
+      },
+      "ko": {
+        "title": "한국대학생멘토연합",
+        "period": "2025",
+        "description": "중·고등학생을 대상으로 찾아가는 멘토링 활동에 참여했습니다."
+      }
+    },
+    {
+      "slug": "buddy-abp",
+      "en": {
+        "title": "Buddy & Academic Buddy Program (ABP)",
+        "period": "2025",
+        "description": "Completed volunteer programs supporting international students on campus."
+      },
+      "ko": {
+        "title": "Buddy · Academic Buddy Program (ABP)",
+        "period": "2025",
+        "description": "외국인 학생을 돕는 Buddy 및 ABP 봉사활동 프로그램을 수료했습니다."
+      }
+    },
+    {
+      "slug": "us-exchange",
+      "en": {
+        "title": "Exchange Student — Angelo State University",
+        "period": "Fall 2024",
+        "description": "Studied abroad at Angelo State University in Texas, USA for one semester."
+      },
+      "ko": {
+        "title": "미국 교환학생 — Angelo State University",
+        "period": "2024년 가을 학기",
+        "description": "미국 텍사스 Angelo State University에서 교환학생으로 한 학기 학업과 생활 경험을 쌓았습니다."
+      }
+    },
+    {
+      "slug": "cloud-training",
+      "en": {
+        "title": "Cloud Training — Major Korean Enterprise (N)",
+        "period": "2025 · 2026 (3 sessions)",
+        "description": "Completed cloud education programs offered by a leading domestic company — three times across 2025 and 2026."
+      },
+      "ko": {
+        "title": "국내 대기업 N사 클라우드 교육",
+        "period": "2025 · 2026 (총 3회)",
+        "description": "국내 대기업 N사에서 제공하는 클라우드 교육 과정을 2025년과 2026년에 걸쳐 총 세 차례 수료했습니다."
+      }
+    },
+    {
+      "slug": "hackathon-judge",
+      "en": {
+        "title": "Hackathon Judge — National Developer Club",
+        "period": "Sep 2025",
+        "description": "Served as a judge at a large-scale hackathon hosted by a national developer community."
+      },
+      "ko": {
+        "title": "국내 대규모 개발자 동아리 해커톤 심사위원",
+        "period": "2025.9",
+        "description": "국내 대규모 개발자 동아리에서 개최한 해커톤 심사위원으로 참여했습니다."
+      }
+    },
+    {
+      "slug": "google-ai-hackathon",
+      "en": {
+        "title": "Google AI Hackathon — SafePrompt Guard",
+        "period": "May 2026",
+        "description": "Built SafePrompt Guard — a tool to detect, mask, and sanitize sensitive data in prompts before sending them to external AI services."
+      },
+      "ko": {
+        "title": "Google AI 해커톤 — SafePrompt Guard",
+        "period": "2026.5",
+        "description": "외부 AI(ChatGPT, Gemini 등) 입력 전 유출 위험을 검사·마스킹하는 SafePrompt Guard를 개발했습니다."
+      }
+    }
+  ]
+}

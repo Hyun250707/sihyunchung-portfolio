@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import type { Profile } from "@/lib/types";
+import { SectionHeader } from "@/components/SectionHeader";
 
 interface ContactProps {
   profile: Profile;
@@ -29,27 +30,27 @@ export function Contact({ profile }: ContactProps) {
   ];
 
   return (
-    <section id="contact" className="border-t border-stone-200 bg-white">
-      <div className="mx-auto max-w-3xl px-6 py-20 sm:py-24">
-        <h2 className="mb-4 text-sm font-medium uppercase tracking-widest text-accent">
-          {t("title")}
-        </h2>
-        <p className="mb-10 max-w-lg text-base leading-relaxed text-stone-600">
+    <section id="contact">
+      <div className="mx-auto max-w-3xl px-6 py-20 sm:py-28">
+        <SectionHeader label={t("title")} />
+        <p className="mb-12 max-w-lg text-base leading-relaxed text-ink-muted sm:text-lg">
           {t("subtitle")}
         </p>
-        <ul className="space-y-4">
+        <ul className="space-y-3">
           {links.map((link) => (
             <li key={link.key}>
               <a
                 href={link.href}
                 target={link.key === "email" ? undefined : "_blank"}
                 rel={link.key === "email" ? undefined : "noopener noreferrer"}
-                className="group flex items-baseline gap-3 text-stone-800 transition-colors hover:text-accent"
+                className="section-panel group flex items-center justify-between rounded-xl px-5 py-4 transition-all hover:shadow-elevated"
               >
-                <span className="w-20 shrink-0 text-sm text-stone-400">
+                <span className="text-xs font-semibold uppercase tracking-[0.15em] text-gold">
                   {t(link.key)}
                 </span>
-                <span className="text-base group-hover:underline">{link.label}</span>
+                <span className="text-sm font-medium text-ink transition-colors group-hover:text-accent">
+                  {link.label}
+                </span>
               </a>
             </li>
           ))}

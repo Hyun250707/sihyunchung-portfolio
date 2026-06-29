@@ -1,25 +1,40 @@
 {
   "name": "Sihyun Chung",
   "nickname": "Sienna",
-  "tagline": "Developer crafting thoughtful digital experiences.",
-  "bio": [
-    "I'm Sihyun Chung, also known as Sienna — a developer who enjoys turning ideas into clean, usable products.",
-    "I focus on building web applications with attention to detail, performance, and accessibility. I care about how things work under the hood as much as how they look and feel.",
-    "When I'm not coding, I like exploring new tools, refining side projects, and learning from the communities around the technologies I use."
+  "tagline": "Connecting those who build technology with those who understand the world.",
+  "profileImage": "/profile.png",
+  "lifePhotos": [
+    "/profile_add/1.jpg",
+    "/profile_add/2.jpg",
+    "/profile_add/3.jpg",
+    "/profile_add/4.jpg"
   ],
+  "bio": [
+    "Hi, I'm Sihyun Chung, also known as Sienna.",
+    "I am an Information and Communication Engineering major and Political Science double major at Yeungnam University. I enjoy building practical solutions through technology, including navigation applications, IoT systems, and AI-powered tools.",
+    "I believe technology can change the world, but only when it is guided by an understanding of people and society. That's why I chose to study both Information and Communication Engineering and Political Science—to bridge the gap between building technology and understanding the world it serves.",
+    "Beyond academics, I have served as President of the IT's Club, mentored students through the Korea University Student Mentor Association, participated in Buddy and ABP volunteer programs, studied abroad at Angelo State University in Texas, and joined the Google AI Hackathon.",
+    "My goal is to become a developer who connects technology, people, and society."
+  ],
+  "education": {
+    "university": "Yeungnam University",
+    "major": "Information and Communication Engineering",
+    "doubleMajor": "Political Science & Diplomacy"
+  },
   "skills": [
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
+    "Flutter",
     "Python",
-    "Tailwind CSS",
-    "PostgreSQL",
+    "FastAPI",
+    "TypeScript",
+    "Next.js",
+    "Raspberry Pi",
+    "YOLOv8",
+    "OpenAI API",
     "Git"
   ],
   "links": {
-    "email": "hello@sihyunchung.dev",
-    "github": "https://github.com/sihyunchung",
+    "email": "22212127@yu.ac.kr",
+    "github": "https://github.com/Hyun250707",
     "linkedin": "https://linkedin.com/in/sihyunchung"
   }
 }

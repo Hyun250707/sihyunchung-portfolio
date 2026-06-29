@@ -1,20 +1,40 @@
 {
   "nav": {
     "about": "About",
+    "experience": "Experience",
     "projects": "Projects",
     "contact": "Contact"
   },
   "hero": {
-    "viewProjects": "View projects"
+    "quote": "Building technology is only half the challenge. Understanding the people it serves is the other half.",
+    "viewProjects": "View projects",
+    "contact": "Contact",
+    "lifeGalleryTitle": "Daily moments",
+    "viewPhoto": "View photo"
   },
   "about": {
     "title": "About",
-    "skillsTitle": "Skills"
+    "skillsTitle": "Skills",
+    "educationTitle": "Education",
+    "universityLabel": "University",
+    "majorLabel": "Major",
+    "doubleMajorLabel": "Double Major"
+  },
+  "experience": {
+    "title": "Experience & Activities",
+    "ongoing": "In progress"
   },
   "projects": {
     "title": "Projects",
     "viewDemo": "Live demo",
-    "viewRepo": "Source code"
+    "viewRepo": "Source code",
+    "viewGallery": "Gallery",
+    "galleryCount": "{count} photos",
+    "galleryCounter": "{current} / {total}",
+    "galleryClose": "Close",
+    "galleryPrev": "Previous image",
+    "galleryNext": "Next image",
+    "galleryImageMissing": "Image not found. Add files under public/projects/"
   },
   "contact": {
     "title": "Contact",

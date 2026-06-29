@@ -1,80 +1,97 @@
 {
   "projects": [
     {
-      "slug": "portfolio-site",
+      "slug": "pathbuddy",
       "featured": true,
-      "period": "2025",
-      "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "next-intl"],
+      "period": "2026",
+      "techStack": ["Flutter", "Dart", "FastAPI", "TMAP API", "YOLOv8", "Raspberry Pi", "BLE"],
       "links": {
-        "repo": "https://github.com/sihyunchung/sihyunchung-portfolio"
+        "repo": "https://github.com/Hyun250707/pathbuddy/tree/main/navi_graduation_project"
       },
       "en": {
-        "title": "Personal Portfolio",
-        "summary": "A bilingual portfolio site with a minimal, typography-focused design.",
-        "description": "Built with Next.js App Router and next-intl for Korean/English support. Content is managed through JSON files for easy updates without code changes."
+        "title": "PathBuddy — Indoor & Outdoor Navigation",
+        "summary": "A Flutter navigation app with outdoor TMAP routing, indoor floor-plan pathfinding, YOLOv8 room recognition, and Raspberry Pi direction display.",
+        "description": "Built for users who struggle with directions, PathBuddy provides car, transit, and pedestrian routing via the TMAP API with a large-text guidance mode. Indoor navigation uses editable floor-plan graphs with A* pathfinding and camera-based room detection via a custom YOLOv8 model. A FastAPI backend and Raspberry Pi with MPU6050 IMU receive live GPS updates to drive a physical arrow display."
       },
       "ko": {
-        "title": "개인 포트폴리오",
-        "summary": "미니멀하고 타이포 중심의 한/영 포트폴리오 사이트입니다.",
-        "description": "Next.js App Router와 next-intl로 한/영을 지원합니다. JSON 파일로 콘텐츠를 관리해 코드 수정 없이 업데이트할 수 있습니다."
+        "title": "PathBuddy — 실내·실외 내비게이션",
+        "summary": "실외 TMAP 길찾기, 실내 도면 경로 안내, YOLOv8 호실 인식, 라즈베리파이 방향 표시를 연동한 Flutter 내비 앱입니다.",
+        "description": "방향감각이 약한 사용자를 위해 PathBuddy는 TMAP API로 장소 검색과 도보·자차·대중교통 경로를 제공하고, '길치 모드'로 큰 글씨 단계별 안내를 강조합니다. 실내에서는 도면 위 핀·통로 그래프와 A* 경로 탐색, YOLOv8 카메라 호실 인식을 지원합니다. FastAPI 백엔드와 라즈베리파이(MPU6050)가 스마트폰 위치를 받아 방향 화살표를 갱신합니다."
       }
     },
     {
-      "slug": "task-flow",
+      "slug": "zoneguard",
       "featured": true,
-      "period": "2024",
-      "techStack": ["React", "Node.js", "PostgreSQL", "REST API"],
+      "period": "2026",
+      "techStack": ["FastAPI", "WebSocket", "Raspberry Pi", "Vanilla JS", "BFS", "IoT"],
+      "thumbnail": "/projects/ZoneGuard/thumbnail.png",
+      "images": [
+        "/projects/ZoneGuard/2.png",
+        "/projects/ZoneGuard/3.png",
+        "/projects/ZoneGuard/4.png",
+        "/projects/ZoneGuard/5.png"
+      ],
       "links": {
-        "demo": "https://example.com/task-flow",
-        "repo": "https://github.com/sihyunchung/task-flow"
+        "repo": "https://github.com/Hyun250707/pathbuddy/tree/main/zoneguard"
       },
       "en": {
-        "title": "Task Flow",
-        "summary": "A team task manager with real-time status updates and filtering.",
-        "description": "Full-stack web app for tracking team tasks with role-based access, drag-and-drop boards, and activity history."
+        "title": "ZoneGuard — IoT Evacuation Guidance",
+        "summary": "A distributed IoT system where zone-based Raspberry Pis guide evacuation via LCD and haptic feedback using BFS routing.",
+        "description": "A FastAPI backend and web dashboard monitor three building zones in real time. When an incident is triggered, a BFS algorithm computes the shortest exit path per zone and sends zone-specific TCP commands to each Raspberry Pi for LCD arrows and vibration alerts, with WebSocket updates on the control UI. Built as a one-day MVP, runnable end-to-end with Pi simulators when hardware is unavailable."
       },
       "ko": {
-        "title": "Task Flow",
-        "summary": "실시간 상태 업데이트와 필터링이 가능한 팀 태스크 매니저입니다.",
-        "description": "역할 기반 접근, 드래그 앤 드롭 보드, 활동 기록을 제공하는 풀스택 웹 앱입니다."
+        "title": "ZoneGuard — IoT 재난 대피 안내",
+        "summary": "건물 구역별 라즈베리파이가 BFS 기반 대피 방향을 LCD·진동으로 안내하는 분산 IoT 관제 시스템입니다.",
+        "description": "FastAPI 서버와 웹 대시보드로 3개 구역(로비·강의실·복도)을 실시간 모니터링하고, 화재 발생 시 BFS 알고리즘으로 구역별 최단 출구 경로를 계산합니다. 각 구역의 라즈베리파이는 TCP로 명령을 수신해 LCD 화살표와 진동으로 대피를 안내하며, WebSocket으로 관제 화면이 즉시 갱신됩니다. Pi 없이도 시뮬레이터로 전체 흐름을 데모할 수 있습니다."
       }
     },
     {
-      "slug": "weather-dash",
+      "slug": "safe-prompt-guard",
       "featured": true,
-      "period": "2024",
-      "techStack": ["TypeScript", "React", "OpenWeather API"],
+      "period": "2026",
+      "techStack": ["Python", "FastAPI", "React", "Vite", "Gemma", "Docker", "SQLite"],
       "links": {
-        "demo": "https://example.com/weather-dash"
+        "repo": "https://github.com/Hyun250707/SafePromptGuard"
       },
       "en": {
-        "title": "Weather Dash",
-        "summary": "A clean weather dashboard with location search and 5-day forecasts.",
-        "description": "Responsive weather app integrating a public API with geolocation, unit toggles, and saved favorite cities."
+        "title": "SafePrompt Guard",
+        "summary": "A Google AI Hackathon project that scans prompts for data leaks, masks secrets, and generates safe prompts before sending to external AI.",
+        "description": "Built for the Google AI Hackathon, SafePrompt Guard uses a 3-stage pipeline — regex, rule-based code/log scanning, and Gemma context analysis — to detect API keys, credentials, and internal data before they reach ChatGPT or Gemini. Includes a React web UI, FastAPI backend, Docker offline bundle, and a native desktop GUI prototype."
       },
       "ko": {
-        "title": "Weather Dash",
-        "summary": "위치 검색과 5일 예보를 제공하는 깔끔한 날씨 대시보드입니다.",
-        "description": "공개 API, geolocation, 단위 전환, 즐겨찾기 도시 저장 기능을 갖춘 반응형 날씨 앱입니다."
+        "title": "SafePrompt Guard",
+        "summary": "Google AI 해커톤 프로젝트 — 외부 AI 입력 전 유출 위험 검사·마스킹·안전 프롬프트 생성 도구입니다.",
+        "description": "Google AI 해커톤에서 개발한 SafePrompt Guard는 정규식, 코드/로그 규칙, Gemma(Ollama) 문맥 분석 3단계로 API Key·비밀번호·내부 정보 유출을 탐지합니다. React 웹 UI, FastAPI 백엔드, Docker 오프라인 번들, Tkinter 네이티브 GUI 프로토타입을 포함합니다."
       }
     },
     {
-      "slug": "study-notes",
-      "featured": false,
-      "period": "2023",
-      "techStack": ["Python", "Flask", "SQLite"],
+      "slug": "sharemate-ai",
+      "featured": true,
+      "period": "2026",
+      "techStack": ["Python", "Streamlit", "OpenAI GPT-4o", "SQLite", "Pillow"],
+      "thumbnail": "/projects/ShareMate_AI/thumbnail.png",
+      "images": [
+        "/projects/ShareMate_AI/1.png",
+        "/projects/ShareMate_AI/2.png",
+        "/projects/ShareMate_AI/3.png",
+        "/projects/ShareMate_AI/4.png",
+        "/projects/ShareMate_AI/5.png",
+        "/projects/ShareMate_AI/6.png",
+        "/projects/ShareMate_AI/7.png",
+        "/projects/ShareMate_AI/8.png"
+      ],
       "links": {
-        "repo": "https://github.com/sihyunchung/study-notes"
+        "repo": "https://github.com/Hyun250707/sharemate-ai"
       },
       "en": {
-        "title": "Study Notes",
-        "summary": "A lightweight note-taking app for organizing study materials by topic.",
-        "description": "Simple CRUD application with markdown support, tagging, and full-text search across notes."
+        "title": "ShareMate AI — Share House Manager",
+        "summary": "An AI-powered Streamlit app for Australian roommates to split receipts, track debts, and manage chores and shopping.",
+        "description": "ShareMate AI helps share-house residents handle everyday household logistics in one place. Users upload grocery receipts for GPT-4o-mini Vision OCR, split shared items evenly, and auto-create settlement records with a debt-simplification summary. The MVP also includes invite-code house sharing, member profiles, chore rotation, and a shared shopping list."
       },
       "ko": {
-        "title": "Study Notes",
-        "summary": "주제별로 학습 자료를 정리하는 가벼운 노트 앱입니다.",
-        "description": "마크다운, 태그, 전체 텍스트 검색을 지원하는 간단한 CRUD 애플리케이션입니다."
+        "title": "ShareMate AI — 쉐어하우스 관리",
+        "summary": "호주 쉐어하우스 룸메이트를 위한 AI 영수증 정산·청소·장보기 통합 웹앱입니다.",
+        "description": "ShareMate AI는 호주에서 함께 사는 룸메이트의 공동생활을 한곳에서 관리하는 Streamlit 기반 MVP입니다. 영수증 이미지를 업로드하면 OpenAI Vision으로 품목과 금액을 추출하고, 공용 품목을 1/N로 나눠 정산 내역을 자동 생성합니다. 초대코드 기반 하우스 공유, 멤버 프로필, 청소 당번, 공용 장바구니까지 SQLite로 동작합니다."
       }
     }
   ]

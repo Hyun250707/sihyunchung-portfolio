@@ -1,0 +1,14 @@
+프로필 사진을 이 폴더에 넣으세요.
+
+파일명: profile.png  (또는 profile.jpg — profile.ko.json의 profileImage 경로와 맞출 것)
+
+권장:
+- 정사각형에 가까운 비율 (1:1)
+- 최소 400×400px
+- 배경이 단순한 사진
+
+예시 경로:
+  D:\portforlio\public\profile.jpg
+
+웹에서 접근 URL:
+  http://localhost:3000/profile.jpg

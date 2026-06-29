@@ -1,25 +1,40 @@
 {
   "name": "정시현",
   "nickname": "Sienna",
-  "tagline": "사용자 경험을 고민하며 만드는 개발자입니다.",
-  "bio": [
-    "Sienna라고도 불리는 정시현입니다. 아이디어를 깔끔하고 사용하기 좋은 제품으로 구현하는 일을 좋아합니다.",
-    "웹 애플리케이션을 만들 때 성능, 접근성, 디테일을 중요하게 생각합니다. 겉모습만큼 내부 구조와 동작 방식도 신경 씁니다.",
-    "코딩 외에도 새로운 도구를 탐색하고, 사이드 프로젝트를 다듬으며, 관심 있는 기술 커뮤니티에서 배우는 시간을 즐깁니다."
+  "tagline": "기술을 만드는 사람과 세상을 이해하는 사람을 연결하는 사람입니다.",
+  "profileImage": "/profile.png",
+  "lifePhotos": [
+    "/profile_add/1.jpg",
+    "/profile_add/2.jpg",
+    "/profile_add/3.jpg",
+    "/profile_add/4.jpg"
   ],
+  "bio": [
+    "안녕하세요, Sienna라고도 불리는 정시현입니다.",
+    "영남대학교에서 정보통신공학을 전공하고 정치외교학을 복수전공하며, 내비게이션 앱, IoT 시스템, AI 기반 도구 등 기술을 통해 실제 문제를 해결하는 프로젝트를 만들고 있습니다.",
+    "기술은 세상을 바꾸는 힘이 있지만, 사람과 사회를 이해할 때 비로소 올바른 방향으로 나아갈 수 있다고 믿습니다. 그래서 저는 기술을 만드는 개발자이면서도, 그 기술이 사람과 사회에 어떤 영향을 미치는지 함께 고민하는 사람이 되고자 정보통신공학과 정치외교학을 함께 공부하고 있습니다.",
+    "IT's 동아리 회장, 한국대학생멘토연합 멘토링, Buddy·ABP 봉사, 미국 Angelo State University 교환학생, Google AI 해커톤 등 다양한 경험을 통해 협업과 글로벌 소통 역량을 키워왔습니다.",
+    "기술과 사람, 그리고 세상을 연결하는 개발자가 되는 것이 저의 목표입니다."
+  ],
+  "education": {
+    "university": "영남대학교",
+    "major": "정보통신공학전공",
+    "doubleMajor": "정치외교학과"
+  },
   "skills": [
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
+    "Flutter",
     "Python",
-    "Tailwind CSS",
-    "PostgreSQL",
+    "FastAPI",
+    "TypeScript",
+    "Next.js",
+    "Raspberry Pi",
+    "YOLOv8",
+    "OpenAI API",
     "Git"
   ],
   "links": {
-    "email": "hello@sihyunchung.dev",
-    "github": "https://github.com/sihyunchung",
+    "email": "22212127@yu.ac.kr",
+    "github": "https://github.com/Hyun250707",
     "linkedin": "https://linkedin.com/in/sihyunchung"
   }
 }

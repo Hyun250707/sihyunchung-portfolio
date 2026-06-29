@@ -7,7 +7,14 @@ export interface Profile {
   name: string;
   nickname: string;
   tagline: string;
+  profileImage?: string;
+  lifePhotos?: string[];
   bio: string[];
+  education: {
+    university: string;
+    major: string;
+    doubleMajor: string;
+  };
   skills: string[];
   links: {
     email: string;
@@ -33,6 +40,7 @@ export interface Project {
   period?: string;
   techStack: string[];
   thumbnail?: string;
+  images?: string[];
   links: ProjectLinks;
   en: ProjectLocaleContent;
   ko: ProjectLocaleContent;
@@ -40,4 +48,21 @@ export interface Project {
 
 export interface ProjectsData {
   projects: Project[];
+}
+
+export interface ExperienceLocaleContent {
+  title: string;
+  period: string;
+  description: string;
+}
+
+export interface Experience {
+  slug: string;
+  ongoing?: boolean;
+  en: ExperienceLocaleContent;
+  ko: ExperienceLocaleContent;
+}
+
+export interface ExperienceData {
+  experiences: Experience[];
 }

@@ -70,7 +70,7 @@ export default async function LocaleLayout({
 
   return (
     <NextIntlClientProvider messages={messages}>
-      <div lang={locale} className="min-h-screen">
+      <div lang={locale} className="page-bg min-h-screen">
         <Header />
         <main>{children}</main>
         <Footer />

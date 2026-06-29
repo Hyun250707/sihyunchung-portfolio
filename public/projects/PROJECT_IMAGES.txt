@@ -1,0 +1,51 @@
+프로젝트 갤러리 이미지 안내
+========================
+
+각 프로젝트마다 폴더를 만들고 아래 파일명으로 저장하세요.
+PNG 또는 JPG 모두 가능합니다. (projects.json 경로와 확장자를 맞출 것)
+
+공통 규칙
+--------
+- thumbnail.png  → 카드에 보이는 대표 썸네일
+- 1.png, 2.png, 3.png … → 갤러리 추가 사진 (개수 제한 없음)
+
+폴더 구조
+--------
+
+public/projects/pathbuddy/
+  thumbnail.png
+  1.png
+  2.png
+  3.png
+
+public/projects/zoneguard/
+  thumbnail.png
+  1.png
+  2.png
+
+public/projects/safe-prompt-guard/
+  thumbnail.png
+  1.png
+  2.png
+
+public/projects/sharemate-ai/
+  thumbnail.png
+  1.png
+  2.png
+
+JPG를 쓰려면
+-----------
+1. 파일을 thumbnail.jpg, 1.jpg 로 저장
+2. content/projects.json 에서 해당 프로젝트의
+   "thumbnail", "images" 경로의 .png 를 .jpg 로 수정
+
+사진 추가/삭제 후
+----------------
+- images 배열에 경로 추가/삭제: content/projects.json
+- npm run dev 새로고침
+
+갤러리 사용법 (웹)
+----------------
+- 카드 썸네일 클릭 또는 「갤러리」 버튼
+- ← → 키 또는 하단 썸네일로 이동
+- Esc 또는 바깥 클릭으로 닫기
