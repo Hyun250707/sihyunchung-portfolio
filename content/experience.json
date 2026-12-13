@@ -4,41 +4,41 @@
       "slug": "melbourne-consulate-intern",
       "ongoing": true,
       "en": {
-        "title": "Intern — Consulate-General of the Republic of Korea in Melbourne",
+        "title": "Cultural Affairs Intern — Consulate General of the Republic of Korea in Melbourne",
         "period": "Jul 2026 – Present",
-        "description": "Supporting consular and administrative work at the Consulate-General of the Republic of Korea in Melbourne, Australia."
+        "description": "Ran ~80 audio cues through the 12-hour Korea Festival 2026 with zero incidents, built the Kompass Map directory of 125 Korean businesses (150 registrations after launch), and supported the consular desk with visa and passport documents."
       },
       "ko": {
-        "title": "주호주연방 대한민국 대사관 멜번 분관 인턴",
+        "title": "주호주연방 대한민국대사관 멜번분관 문화과 인턴",
         "period": "2026.7 ~",
-        "description": "호주 멜번 소재 주호주연방 대한민국 대사관 멜번 분관에서 영사·행정 업무를 지원하며 인턴십을 진행 중입니다."
+        "description": "12시간 동안 이어진 Korea Festival 2026에서 음향 큐 약 80개를 사고 없이 운영했고, 한인 사업체 125곳을 모은 Kompass Map 디렉토리를 구축해 런칭 후 등록 업체를 150곳으로 늘렸습니다. 영사 민원실에서 비자·여권 서류 처리도 지원했습니다."
       }
     },
     {
       "slug": "club-president",
       "en": {
-        "title": "President — IT's Club",
-        "period": "2025",
-        "description": "Led IT's, a university IT club, planning activities and coordinating members."
+        "title": "President — IT's Club, Yeungnam University",
+        "period": "Mar 2025 – Feb 2026",
+        "description": "Led a ~150-member IT club. Planned a student–alumni homecoming that raised the alumni-to-student ratio from 1:4 to 1:2, secured university SW-program funding and settled every expense with complete receipts."
       },
       "ko": {
-        "title": "IT's 동아리 회장",
-        "period": "2025",
-        "description": "대학 IT 동아리 IT's를 이끌며 활동 기획 및 구성원 운영을 담당했습니다."
+        "title": "영남대학교 IT 동아리 IT's 회장",
+        "period": "2025.3 ~ 2026.2",
+        "description": "약 150명 규모 동아리를 이끌었습니다. 재학생과 동문을 잇는 홈커밍을 기획해 동문 대 재학생 비율을 1:4에서 1:2로 높였고, SW중심대학사업 지원금을 확보해 모든 지출을 빠짐없이 정산했습니다."
       }
     },
     {
       "slug": "undergraduate-researcher",
       "ongoing": true,
       "en": {
-        "title": "Undergraduate Research Student",
+        "title": "Undergraduate Assistant — Data Science Lab, Yeungnam University",
         "period": "Jan 2026 – Present",
-        "description": "Affiliated with a faculty research lab as an undergraduate research student."
+        "description": "Joined on a professor's recommendation to support course operations for Big Data Applications."
       },
       "ko": {
-        "title": "학부연구생",
+        "title": "영남대학교 데이터사이언스랩(DSL) 학부 조교",
         "period": "2026.1 ~",
-        "description": "교수 연구실에 학부연구생으로 소속되어 연구실 활동에 참여했습니다."
+        "description": "교수 추천으로 합류해 '빅데이터 응용' 수업 운영을 지원하고 있습니다."
       }
     },
     {
@@ -68,42 +68,55 @@
       }
     },
     {
+      "slug": "rmit-global-competency",
+      "en": {
+        "title": "Global Competency Program — RMIT University, Melbourne",
+        "period": "Jul – Aug 2025 (5 weeks)",
+        "description": "Developed the Node.js backend of a cafe seat reservation system as a team capstone project."
+      },
+      "ko": {
+        "title": "RMIT University Global Competency Program (호주 멜번)",
+        "period": "2025.7 ~ 2025.8 (5주)",
+        "description": "팀 캡스톤 프로젝트로 카페 좌석 예약 시스템의 Node.js 백엔드를 개발했습니다."
+      }
+    },
+    {
       "slug": "us-exchange",
       "en": {
         "title": "Exchange Student — Angelo State University",
         "period": "Fall 2024",
-        "description": "Studied abroad at Angelo State University in Texas, USA for one semester."
+        "description": "Studied at Angelo State University in Texas for one semester, tutoring ~40 international students in Korean and co-leading weekly English sessions for ~30 Korean exchange students."
       },
       "ko": {
         "title": "미국 교환학생 — Angelo State University",
         "period": "2024년 가을 학기",
-        "description": "미국 텍사스 Angelo State University에서 교환학생으로 한 학기 학업과 생활 경험을 쌓았습니다."
+        "description": "미국 텍사스 Angelo State University에서 한 학기 동안 공부하며 외국인 학생 약 40명에게 한국어 튜터링을 하고, 한국인 교환학생 약 30명 대상 주간 영어 세션을 함께 운영했습니다."
       }
     },
     {
       "slug": "cloud-training",
       "en": {
-        "title": "Cloud Training — Major Korean Enterprise (N)",
-        "period": "2025 · 2026 (3 sessions)",
-        "description": "Completed cloud education programs offered by a leading domestic company — three times across 2025 and 2026."
+        "title": "NAVER Cloud Platform Certifications",
+        "period": "Jul 2025 – Mar 2026 (3 certifications)",
+        "description": "Certified Professional – Security (Mar 2026) and AI (Dec 2025); Certified Associate (Jul 2025)."
       },
       "ko": {
-        "title": "국내 대기업 N사 클라우드 교육",
-        "period": "2025 · 2026 (총 3회)",
-        "description": "국내 대기업 N사에서 제공하는 클라우드 교육 과정을 2025년과 2026년에 걸쳐 총 세 차례 수료했습니다."
+        "title": "네이버클라우드플랫폼 자격증 3종",
+        "period": "2025.7 ~ 2026.3",
+        "description": "Certified Professional – Security(2026.3), AI(2025.12), Certified Associate(2025.7)를 취득했습니다."
       }
     },
     {
       "slug": "hackathon-judge",
       "en": {
-        "title": "Hackathon Judge — National Developer Club",
+        "title": "Hackathon Judge — LIKELION",
         "period": "Sep 2025",
-        "description": "Served as a judge at a large-scale hackathon hosted by a national developer community."
+        "description": "Evaluated participating teams' problem definitions and solutions at a hackathon hosted by LIKELION, a nationwide developer community."
       },
       "ko": {
-        "title": "국내 대규모 개발자 동아리 해커톤 심사위원",
+        "title": "멋쟁이사자처럼 해커톤 심사위원",
         "period": "2025.9",
-        "description": "국내 대규모 개발자 동아리에서 개최한 해커톤 심사위원으로 참여했습니다."
+        "description": "전국 규모 개발자 커뮤니티 멋쟁이사자처럼의 해커톤에서 참가팀의 문제 정의와 해결 방안을 평가했습니다."
       }
     },
     {
