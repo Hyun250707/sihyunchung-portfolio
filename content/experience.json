@@ -29,16 +29,15 @@
     },
     {
       "slug": "undergraduate-researcher",
-      "ongoing": true,
       "en": {
         "title": "Undergraduate Assistant — Data Science Lab, Yeungnam University",
-        "period": "Jan 2026 – Present",
+        "period": "Jan – Aug 2026",
         "description": "Joined on a professor's recommendation to support course operations for Big Data Applications."
       },
       "ko": {
         "title": "영남대학교 데이터사이언스랩(DSL) 학부 조교",
-        "period": "2026.1 ~",
-        "description": "교수 추천으로 합류해 '빅데이터 응용' 수업 운영을 지원하고 있습니다."
+        "period": "2026.1 ~ 2026.8",
+        "description": "교수 추천으로 합류해 '빅데이터 응용' 수업 운영을 지원했습니다."
       }
     },
     {
