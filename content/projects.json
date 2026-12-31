@@ -51,7 +51,7 @@
       "period": "2026",
       "techStack": ["Python", "FastAPI", "React", "Vite", "Gemma", "Docker", "SQLite"],
       "links": {
-        "repo": "https://github.com/Hyun250707/SafePromptGuard"
+        "repo": "https://github.com/BuildGuardAI/SafePromptGuard_v3"
       },
       "en": {
         "title": "SafePrompt Guard",
