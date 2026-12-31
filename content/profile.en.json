@@ -13,7 +13,7 @@
     "Hi, I'm Sihyun Chung, also known as Sienna.",
     "I am an Information and Communication Engineering major and Political Science double major at Yeungnam University. I enjoy building practical solutions through technology, including navigation applications, IoT systems, and AI-powered tools.",
     "I believe technology can change the world, but only when it is guided by an understanding of people and society. That's why I chose to study both Information and Communication Engineering and Political Science—to bridge the gap between building technology and understanding the world it serves.",
-    "Beyond academics, I work as a Cultural Affairs Intern at the Consulate General of the Republic of Korea in Melbourne, led the ~150-member IT's Club as President, studied abroad at Angelo State University in Texas, and joined the Google AI Hackathon.",
+    "Beyond academics, I worked as a Cultural Affairs Intern at the Consulate General of the Republic of Korea in Melbourne, led the ~150-member IT's Club as President, studied abroad at Angelo State University in Texas, and joined the Google AI Hackathon.",
     "My goal is to connect technology with people and business, turning technical understanding into real-world outcomes."
   ],
   "education": {
@@ -28,7 +28,6 @@
     "TypeScript",
     "Next.js",
     "Raspberry Pi",
-    "YOLOv8",
     "OpenAI API",
     "Git"
   ],
