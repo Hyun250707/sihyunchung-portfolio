@@ -6,12 +6,12 @@
       "en": {
         "title": "Cultural Affairs Intern — Consulate General of the Republic of Korea in Melbourne",
         "period": "Jul 2026 – Present",
-        "description": "Ran ~80 audio cues through the 12-hour Korea Festival 2026 with zero incidents, built the Kompass Map directory of 125 Korean businesses (150 registrations after launch), and supported the consular desk with visa and passport documents."
+        "description": "Ran ~80 audio cues through the 12-hour Korea Festival 2026 with no audio errors, built the Kompass Map directory of 125 Korean businesses (150 registrations after launch), and supported the consular desk with visa and passport documents."
       },
       "ko": {
         "title": "주호주연방 대한민국대사관 멜번분관 문화과 인턴",
         "period": "2026.7 ~",
-        "description": "12시간 동안 이어진 Korea Festival 2026에서 음향 큐 약 80개를 사고 없이 운영했고, 한인 사업체 125곳을 모은 Kompass Map 디렉토리를 구축해 런칭 후 등록 업체를 150곳으로 늘렸습니다. 영사 민원실에서 비자·여권 서류 처리도 지원했습니다."
+        "description": "12시간 동안 이어진 Korea Festival 2026에서 음향 큐 약 80개를 오류 없이 운영했고, 한인 사업체 125곳을 모은 Kompass Map 디렉토리를 구축해 런칭 후 등록 업체를 150곳으로 늘렸습니다. 영사 민원실에서 비자·여권 서류 처리도 지원했습니다."
       }
     },
     {
@@ -123,12 +123,12 @@
       "en": {
         "title": "Google AI Hackathon — SafePrompt Guard",
         "period": "May 2026",
-        "description": "Built SafePrompt Guard — a tool to detect, mask, and sanitize sensitive data in prompts before sending them to external AI services."
+        "description": "Handled planning and the final presentation for SafePrompt Guard, a team project that detects and masks sensitive data in prompts before they reach external AI services."
       },
       "ko": {
         "title": "Google AI 해커톤 — SafePrompt Guard",
         "period": "2026.5",
-        "description": "외부 AI(ChatGPT, Gemini 등) 입력 전 유출 위험을 검사·마스킹하는 SafePrompt Guard를 개발했습니다."
+        "description": "외부 AI(ChatGPT, Gemini 등) 입력 전 유출 위험을 검사·마스킹하는 팀 프로젝트 SafePrompt Guard의 기획과 발표를 맡았습니다."
       }
     }
   ]
